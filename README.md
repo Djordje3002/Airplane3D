@@ -1,10 +1,16 @@
-# Aeris · Airplane3D
+<h1 align="center">Aeris</h1>
 
-[**Fly the demo](https://djordje3002.github.io/Airplane3D/) · [Camera and rendering](#camera-and-rendering) · [Run locally](#run-locally)
+<p align="center">Choose one of three jets, follow it off the runway and fly through a window into a four-room cabin.</p>
 
-Choose a jet on the runway, follow it through takeoff and fly through a window into a four-room cabin. Scroll backward to reverse the entire trip. The tour runs from one HTML file with its own WebGL 2 renderer.
+<p align="center"><a href="https://djordje3002.github.io/Airplane3D/"><strong>Fly the demo ↗</strong></a> &nbsp; · &nbsp; WebGL 2 · Software rasterization · Single HTML file</p>
 
 [![Global 7500 on the runway at sunset, rendered by Aeris](runway.jpg)](https://djordje3002.github.io/Airplane3D/)
+
+[Camera and rendering](#camera-and-rendering) · [Run locally](#run-locally)
+
+## Cross the window in reverse
+
+Scroll back just after entering the cabin. The interior camera gives way to an exterior view of the jet in flight. Both cameras follow the same progress value, so you can stop on either side of the glass and change direction.
 
 ## Try the flight
 
@@ -29,3 +35,5 @@ Both previews use the software renderer. WebGL adds surface textures and lightin
 ## Run locally
 
 Open `index.html` in a modern browser. The meshes, shaders and encoded sky images ship in the file. To check the camera handoff, scroll slowly in both directions through the cabin window, then use **Home** and change aircraft.
+
+[Fly the demo ↗](https://djordje3002.github.io/Airplane3D/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
